@@ -1,0 +1,9 @@
+
+git init
+git add .
+git commit -m "first commit"
+git config --global user.email"yoytube@gmail.com"
+git config --global user.name"AIMINTU"
+git branch -M main
+git remote add origin https://github.com/AIMINTU/my-first-github.git
+git push -u origin main
